@@ -232,7 +232,7 @@ class PIDJointPositionControlPolicy(Policy):
         #TODO get the desired torque using PID control
         torque_desired = ...
 
-        # Set control inputs (assuming velocity control)
+        # Set control inputs (assuming motor control)
         data.ctrl[self.ctrl_idx] = torque_desired
 
     def reset(self):
