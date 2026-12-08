@@ -290,15 +290,15 @@ class PerceptionBoxPushPolicy(BoxPushPolicy):
     Args:
         model (mujoco.MjModel): The MuJoCo model object.
         camera (str): The name of the camera that captures the images.
-        estimate_box_position (Callable[[np.ndarray, np.ndarray], np.ndarray | None]): Estimates
-            the box's position from an RGB image and a depth image, or returns None if the box
-            is not in view.
+        estimate_box_position (Callable[[np.ndarray, np.ndarray, str], np.ndarray | None]): Estimates
+            the box's position from an RGB image, a depth image, and the name of the camera that
+            captured them, or returns None if the box is not in view.
         camera_fps (float): How many images the camera captures per second. The policy keeps
             the last estimate in between.
     """
 
     def __init__(self, model: mujoco.MjModel, camera: str,
-                 estimate_box_position: Callable[[np.ndarray, np.ndarray], np.ndarray | None],
+                 estimate_box_position: Callable[[np.ndarray, np.ndarray, str], np.ndarray | None],
                  camera_fps: float = 30):
         super().__init__(model)
         self.renderer = mujoco.Renderer(model)  # renders the camera's images
@@ -329,7 +329,7 @@ class PerceptionBoxPushPolicy(BoxPushPolicy):
         if data.time >= self.next_image_time:
             self.next_image_time += self.camera_period
             rgb_image, depth_image = self.capture_images(data)
-            estimate = self.estimate_box_position(rgb_image, depth_image)
+            estimate = self.estimate_box_position(rgb_image, depth_image, self.camera)
             if estimate is not None:  # otherwise keep the last estimate
                 self.box_pos = estimate
 
