@@ -23,6 +23,7 @@ dependencies:
       - ur-analytic-ik
       - unified-planning[fast-downward]
       - pddlgym
+      - git+https://github.com/guyazran/jupyter-timeout
       - gymjoco @ git+https://github.com/guyazran/GymJoCo
       - gymnasium
       - stable-baselines3
