@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="trebuchet ms, verdana, arial, sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333333"/></marker></defs>
+  <path d="M406.8 66.2A225 145 0 0 1 508.4 120.8" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M544.5 190.0A225 145 0 0 1 504.5 283.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M364.9 342.1A225 145 0 0 1 275.1 342.1" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M135.5 283.0A225 145 0 0 1 95.5 190.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M131.6 120.8A225 145 0 0 1 233.2 66.2" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="241.0" y="28.0" width="158" height="54" rx="4" fill="#ECECFF" stroke="#9370DB"/>
+  <text x="320.0" y="51.0" text-anchor="middle" font-size="16" fill="#333333">Task planning</text>
+  <text x="320.0" y="71.0" text-anchor="middle" font-size="14" fill="#333333">which actions?</text>
+  <rect x="455.0" y="128.2" width="158" height="54" rx="4" fill="#ECECFF" stroke="#9370DB"/>
+  <text x="534.0" y="151.2" text-anchor="middle" font-size="16" fill="#333333">Motion planning</text>
+  <text x="534.0" y="171.2" text-anchor="middle" font-size="14" fill="#333333">which path?</text>
+  <rect x="373.3" y="290.3" width="158" height="54" rx="4" fill="#ECECFF" stroke="#9370DB"/>
+  <text x="452.3" y="313.3" text-anchor="middle" font-size="16" fill="#333333">Control</text>
+  <text x="452.3" y="333.3" text-anchor="middle" font-size="14" fill="#333333">which commands?</text>
+  <rect x="108.7" y="290.3" width="158" height="54" rx="4" fill="#ECECFF" stroke="#9370DB"/>
+  <text x="187.7" y="323.3" text-anchor="middle" font-size="16" fill="#333333">Robot</text>
+  <rect x="27.0" y="128.2" width="158" height="54" rx="4" fill="#ECECFF" stroke="#9370DB"/>
+  <text x="106.0" y="151.2" text-anchor="middle" font-size="16" fill="#333333">Perception</text>
+  <text x="106.0" y="171.2" text-anchor="middle" font-size="14" fill="#333333">where is everything?</text>
+</svg>
